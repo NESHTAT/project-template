@@ -1,0 +1,30 @@
+name: NESHTAT · базовые проверки
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Проверить документацию
+        run: |
+          for file in README.md CONTRIBUTING.md SECURITY.md; do
+            test -s "$file" || { echo "Missing $file"; exit 1; }
+          done
+      - name: Проверить изменения
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then
+            BASE=$(git hash-object -t tree /dev/null)
+          fi
+          git diff --check "$BASE" HEAD
