@@ -1,54 +1,59 @@
 <div align="center">
 
-# Название продукта
+**English** · [Русский](README.ru.md)
 
-**Что пользователь сделает и какой результат получит**
+# Product name
 
-Проект [НЕШТАТ](https://neshtat.ru/ru/)
+**What users can do and what they get**
 
-<!-- Укажите фактический статус и версию: демо, исходники, предварительный или стабильный выпуск. -->
+A [NESHTAT](https://neshtat.ru/) project
 
-<!-- Добавьте рабочую ссылку на демо или документацию. Скачивание — только после выпуска. -->
-[Быстрый старт](#быстрый-старт) · [Разработка](CONTRIBUTING.md) · [Безопасность](SECURITY.md) · [Лицензия](#лицензия)
+<!-- State the actual version and status: demo, source preview, prerelease or stable. -->
+<!-- Link to a working demo or guide. Offer downloads only after release. -->
+[Quick start](#quick-start) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [License](#license)
 
 </div>
 
-> **Для автора:** [создайте репозиторий из шаблона](https://github.com/NESHTAT/project-template/generate), пройдите [чек-лист запуска](SETUP.md) и замените этот блок описанием продукта. [Пример первого экрана — Neskit](https://github.com/NESHTAT/neskit).
+> **For maintainers:** [create a repository from this template](https://github.com/NESHTAT/project-template/generate), follow the [setup checklist](SETUP.md) and replace this note with your product description. [Example: Neskit](https://github.com/NESHTAT/neskit).
 
-<!-- Два-три предложения: кто работает, что вводит, какой результат забирает.
-Если README на английском, добавьте короткий русский абзац и ссылку на русскую инструкцию.
-Покажите результат на вымышленных данных. По клику откройте тот же сценарий:
-[![Описание видимого результата](docs/preview.png)](адрес-сценария)
+<!-- Explain who supplies what input and what result they get in two or three sentences.
+Update README.md and README.ru.md together. Write About in English first, then Russian.
+Use fictional data and link the screenshot to the same scenario:
+[![Describe the visible result](docs/preview.png)](scenario-url)
 -->
 
-## Быстрый старт
+## Quick start
 
-<!-- Оставьте только доступные способы. Первым идёт самый короткий путь к результату. -->
+<!-- Keep supported methods only. Show the shortest route to a result first. -->
 
-### В браузере
+### In a browser
 
-<!-- Прямая ссылка на демо → одно действие → что должно измениться. Что требует установки? -->
+<!-- Direct demo link → one action → expected change. What requires installation? -->
 
-### Из исходников
+### From source
 
-<!-- Проверенные ОС и зависимости. Укажите точные команды клонирования, установки и запуска.
-Далее: адрес или окно, первое действие, ожидаемый результат, остановка.
-После выпуска добавьте раздел «Готовая версия» с прямой ссылкой, платформами и проверкой файла. -->
+<!-- List tested systems and dependencies, exact clone, install and start commands,
+where to open the app, the first action, expected result and how to stop.
+After release, add a download section with a direct link, platforms and file verification. -->
 
-## Возможности
+## Features
 
-<!-- Два-три действия из текущей версии. Пример: «Свяжите ползунки с формулой —
-при изменении количества пересчитается итог». Подробности вынесите в руководство. -->
+<!-- Show two or three actions in the current version. Example: link sliders to a formula
+so changing the quantity updates the total. Move details to the guide. -->
 
-## Данные и ограничения
+## Data and limitations
 
-<!-- Какие данные сохраняются, как удалить их, куда отправляются запросы, нужны ли внешние сервисы? -->
+<!-- What is stored? How can users delete it? Where do requests go? Which services are required? -->
 
-## Помощь и разработка
+## Key terms
 
-<!-- Добавьте рабочие ссылки на руководство, Issues, изменения и публичный план, если он есть. -->
-[Как внести изменения](CONTRIBUTING.md) · [Как сообщить об уязвимости](SECURITY.md)
+<!-- Define each term and give an example. Check the Russian edition for the same meaning. -->
 
-## Лицензия
+## Help and development
 
-<!-- Укажите условия использования и ссылку на LICENSE после выбора лицензии. -->
+<!-- Link to the guide, issues, changelog and public roadmap where available. -->
+[Contribute](CONTRIBUTING.md) · [Report a vulnerability](SECURITY.md)
+
+## License
+
+<!-- State the terms and link to LICENSE after choosing a license. -->
